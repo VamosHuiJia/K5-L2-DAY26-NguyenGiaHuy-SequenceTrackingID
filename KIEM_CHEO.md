@@ -47,3 +47,6 @@ Các cặp bên dưới cần đối chiếu camera và point cloud, thống nh�
 | 30 | 15 | Nguyễn Quốc Khánh (3) ↔ Đoàn Quang Minh (4) | Pedestrian `(23.2, -8.8)` | kích thước lệch quá 15% | Chờ xác minh trên CVAT |
 | 31 | 15 | Nguyễn Quốc Khánh (3) ↔ Đoàn Quang Minh (4) | Pedestrian `(24.5, 8.9)` | kích thước lệch quá 15% | Chờ xác minh trên CVAT |
 | 32 | 15 | Nguyễn Quốc Khánh (3) ↔ Đoàn Quang Minh (4) | Car `(15.5, 5.9)` | hướng lệch quá 15 độ | Chờ xác minh trên CVAT |
+| Phase 1 | Nguyễn Quốc Khánh (3) → Đoàn Quang Minh (4) | 16–21 | Pedestrian | Thiếu cuboid cho Pedestrian ở các frame 16–21 | Chờ sửa |
+| Phase 1 | Nguyễn Quốc Khánh (3) → Đoàn Quang Minh (4) | 19–24 | Car | Hướng mũi cuboid bị lệch từ frame 19 đến frame 24 (frame cuối của chuỗi) | Chờ sửa |
+| Phase 1 | Nguyễn Quốc Khánh (3) → Đoàn Quang Minh (4) | 15–24 | Nhóm 5 Pedestrian sát nhau | 5 Pedestrian đứng sát nhau bị dính/chồng khối ở các frame trước, đến frame 24 mới tách ra | Chờ sửa |
