@@ -6,9 +6,17 @@
 | Phase 1 | Mai Quang Khải (2) → Nguyễn Quốc Khánh (3) | 9–15 | Các Pedestrian vùng `(14.3..15.1, -5.2..-8.3)` | Kích thước chiều dài quá lớn (~`1.04 m` so với chuẩn `0.6 × 0.6 × 1.75 m`), gây lệch >15% ở frame gối 9 và 15 | Đã sửa |
 | Phase 1 | Mai Quang Khải (2) → Nguyễn Quốc Khánh (3) | 15 | Pedestrian `(24.6, 8.3)` | Chỉ người 3 gán tại frame gối 15 (chưa khớp với người 4) | Đã sửa |
 | Phase 1 | Mai Quang Khải (2) → Nguyễn Quốc Khánh (3) | 15 | Car `(15.5, 5.9)` | Hướng khối lệch >15° so với người 4 tại frame gối 15 | Đã xác minh (hướng Khánh khớp Khải ~0°, đã báo Minh sửa) |
-| Phase 1 | Nguyễn Quốc Khánh (3) → Đoàn Quang Minh (4) | 16–21 | Pedestrian | Thiếu cuboid cho Pedestrian ở các frame 16–21 | Chờ sửa |
-| Phase 1 | Nguyễn Quốc Khánh (3) → Đoàn Quang Minh (4) | 19–24 | Car | Hướng mũi cuboid bị lệch từ frame 19 đến frame 24 (frame cuối của chuỗi) | Chờ sửa |
-| Phase 1 | Nguyễn Quốc Khánh (3) → Đoàn Quang Minh (4) | 15–24 | Nhóm 5 Pedestrian sát nhau | 5 Pedestrian đứng sát nhau bị dính/chồng khối ở các frame trước, đến frame 24 mới tách ra | Chờ sửa |
+| Phase 1 | Đoàn Quang Minh (4) → Nguyễn Gia Huy (1) | 0–2 | Cyclist `(29.6 → 27.5, 4.2)` | Thiếu cuboid dù thấy rõ trong ảnh và đủ điểm LiDAR; khối chỉ bắt đầu từ frame 3 | Chờ sửa |
+| Phase 1 | Đoàn Quang Minh (4) → Nguyễn Gia Huy (1) | 0–3 | Car `(32.4, 6.2)` | Thiếu cuboid (QUYET_DINH.md mục 2 đã chốt giữ xe này); frame 4 đã bổ sung | Chờ sửa |
+| Phase 1 | Đoàn Quang Minh (4) → Nguyễn Gia Huy (1) | 0–4 | Car `(24.5, 6.2)` | Khối dài `5.26 m`, thừa khoảng `1 m` ở đầu xe; xe thật dài khoảng `4.2–4.4 m` | Chờ sửa |
+| Phase 1 | Đoàn Quang Minh (4) → Nguyễn Gia Huy (1) | 4 | Pedestrian `(20.8, -9.1)` | Người bị nhóm 5 người che, trong khối chỉ còn 4 điểm LiDAR (dưới ngưỡng 10); đề nghị xóa khối ở frame này | Chờ sửa |
+| Phase 1 | Đoàn Quang Minh (4) → Nguyễn Gia Huy (1) | 3 | Pedestrian `(34.9, -4.7)` | Khối lệch khoảng `0.25 m` về phía cảm biến và chỉ dài `0.35 m` nên chỉ ôm 8 điểm | Chờ sửa |
+| Phase 1 | Đoàn Quang Minh (4) → Nguyễn Gia Huy (1) | 0–4 | Hai Pedestrian `(21–22, 8.0–8.7)` | Đáy khối lơ lửng và thay đổi giữa các frame; khối quá mỏng (`0.35 m`) và thấp (`1.51–1.55 m`) | Chờ sửa |
+| Phase 1 | Đoàn Quang Minh (4) → Nguyễn Gia Huy (1) | 0–4 | Car `(15.7, 6.1)` | Đáy khối cao hơn mặt đường khoảng `0.1–0.15 m`; khối cao `1.30 m`, hơi thấp so với xe | Chờ sửa |
+| Phase 1 | Đoàn Quang Minh (4) → Nguyễn Gia Huy (1) | 0–4 | Nhóm 5 Pedestrian `(11–13, -5 → -8)` | Kích thước cùng một người không ổn định giữa các frame, ví dụ người ở `y ≈ -7.5` dài `0.76 / 0.85 / 0.51 / 0.73 / 0.73 m` | Chờ sửa |
+| Phase 1 | Nguyễn Quốc Khánh (3) → Đoàn Quang Minh (4) | 16–21 | Pedestrian | Thiếu cuboid cho Pedestrian ở các frame 16–21 | Đã sửa: bổ sung người thứ hai ở frame 15–20; frame 21 không có điểm LiDAR tại vị trí này. Chờ Khánh xác nhận |
+| Phase 1 | Nguyễn Quốc Khánh (3) → Đoàn Quang Minh (4) | 19–24 | Car | Hướng mũi cuboid bị lệch từ frame 19 đến frame 24 (frame cuối của chuỗi) | Đã sửa: Car `(15.5, 6.3)` quay về ~0° ở cả frame 15–24. Chờ Khánh xác nhận |
+| Phase 1 | Nguyễn Quốc Khánh (3) → Đoàn Quang Minh (4) | 15–24 | Nhóm 5 Pedestrian sát nhau | 5 Pedestrian đứng sát nhau bị dính/chồng khối ở các frame trước, đến frame 24 mới tách ra | Đã sửa: tách hai khối ở frame 24; frame 22 còn chạm nhẹ dưới `0.1 m` do đứng sát nhau. Chờ Khánh xác nhận |
 
 ## Danh sách đối chiếu tự động Phase 1 cần xác minh
 
